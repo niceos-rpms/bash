@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/bash"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "bash",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "bash"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.3-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d6f3b91104476fc3d68329b9d9865f10ec77457e2c54c910ca435d75ef9b8378"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c687047b9ca3d3d66beff15be8420315e088a0e1586d1b898a7da505e68c1d10"
+        }
+      ],
+      "purl": "pkg:rpm/bash@5.3-2",
+      "type": "library",
+      "version": "5.3-2"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "62dd49c44c399ed1b3f7f731e87a782334d834f08e098a35f2c87547d5dbb269"
+        }
+      ],
+      "name": "bash-5.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "bash-5.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/bash"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "bash",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "bash"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.3-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d6f3b91104476fc3d68329b9d9865f10ec77457e2c54c910ca435d75ef9b8378"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c687047b9ca3d3d66beff15be8420315e088a0e1586d1b898a7da505e68c1d10"
+        }
+      ],
+      "purl": "pkg:rpm/bash@5.3-2",
+      "type": "library",
+      "version": "5.3-2"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

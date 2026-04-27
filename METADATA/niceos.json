@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:bash:bash:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "readline"
+    ],
+    "Provides": [
+      "bash",
+      "dash",
+      "bash-doc = 5.3"
+    ],
+    "Requires": [
+      "bash = 5.3-2",
+      "libacl",
+      "readline"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/bash@5.3-2"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c687047b9ca3d3d66beff15be8420315e088a0e1586d1b898a7da505e68c1d10",
+  "metadata_format": 2,
+  "package_dir": "bash",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/bash.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "bash-5.3.tar.gz",
+        "gost12": "5ded6a53429f3b9e2353bacd1bfa0a4a97002719fc632d86558b4b6a0a20800c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "bash-5.3.tar.gz",
+        "remote_url": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz",
+        "sha256": "62dd49c44c399ed1b3f7f731e87a782334d834f08e098a35f2c87547d5dbb269",
+        "size": 11354270,
+        "token": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz",
+        "wanted": "bash-5.3.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.3-2",
+    "gost12": "b01045e8f47bfc602349c0d0cae3fa4ad170d5a29ee9213fdeb8c7abe788d470",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "bash",
+    "preprocessed_sha256": "372b325ffffee19ed193c88e3474f5e1be1b24a958045ad37eeb7c74e1e8fbe7",
+    "release": "2",
+    "sha256": "d6f3b91104476fc3d68329b9d9865f10ec77457e2c54c910ca435d75ef9b8378",
+    "summary": "The main Bash shell package, providing a command-line interface and script interpreter",
+    "url": "http://www.gnu.org/software/bash",
+    "version": "5.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}

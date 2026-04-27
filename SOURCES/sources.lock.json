@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "bash-5.3.tar.gz",
+      "gost12": "5ded6a53429f3b9e2353bacd1bfa0a4a97002719fc632d86558b4b6a0a20800c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "bash-5.3.tar.gz",
+      "remote_url": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz",
+      "sha256": "62dd49c44c399ed1b3f7f731e87a782334d834f08e098a35f2c87547d5dbb269",
+      "size": 11354270,
+      "token": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz",
+      "wanted": "bash-5.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "bash",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.3-2",
+    "name": "bash",
+    "release": "2",
+    "version": "5.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "bash.spec",
+    "gost12": "b01045e8f47bfc602349c0d0cae3fa4ad170d5a29ee9213fdeb8c7abe788d470",
+    "preprocessed_sha256": "372b325ffffee19ed193c88e3474f5e1be1b24a958045ad37eeb7c74e1e8fbe7",
+    "sha256": "d6f3b91104476fc3d68329b9d9865f10ec77457e2c54c910ca435d75ef9b8378"
+  }
+}
